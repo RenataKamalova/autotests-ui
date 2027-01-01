@@ -19,5 +19,3 @@ with sync_playwright() as playwright:
     username_input.fill('username')
 
     expect(registration_button).to_be_enabled()
-    
-    
